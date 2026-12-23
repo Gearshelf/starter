@@ -22,3 +22,16 @@ describe('parseData', () => {
     expect(d.products).toEqual([]);
   });
 });
+
+describe('demo stores', () => {
+  const files = import.meta.glob<unknown>('../demos/*/*.json', { eager: true, import: 'default' });
+  const dirs = [...new Set(Object.keys(files).map((k) => k.split('/')[2]))];
+  it.each(dirs)('%s loads and uses a known theme and layout', (dir) => {
+    const d = parseData(files[`../demos/${dir}/store.json`] as StoreFile, files[`../demos/${dir}/products.json`] as ProductFile[]);
+    expect(d.products.length).toBeGreaterThan(5);
+    expect(d.org.settings.theme).toBeDefined();
+  });
+  it('rejects an unknown theme or layout', () => {
+    expect(() => parseData({ name: 'X', theme: 'neo', layout: 'tiles' }, [])).toThrow(/"theme" must be one of[\s\S]*"layout" must be one of/);
+  });
+});

@@ -8,7 +8,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",
-    "verify": "astro check && vitest run && astro build"
+    "verify": "astro check && vitest run && astro build",
+    "build:demos": "node scripts/build-demos.mjs"
   },
   "dependencies": {
     "astro": "^7.5.3"

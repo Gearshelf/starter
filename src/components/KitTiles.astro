@@ -1,0 +1,19 @@
+---
+import type { Collection } from '../lib/store/types';
+import { path } from '../lib/format';
+interface Props { items: Pick<Collection, 'slug' | 'name' | 'kind' | 'description'>[] }
+const { items } = Astro.props;
+---
+{items.length > 0 && (
+  <section class="section" data-unfiltered>
+    <h2>Setups and video kits</h2>
+    <div class="tiles">
+      {items.map((c) => (
+        <a class="tile" href={path(c.kind === 'kit' ? `/k/${c.slug}/` : `/collections/${c.slug}/`)}>
+          <strong>{c.name}</strong>
+          <span>{c.description}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

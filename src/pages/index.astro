@@ -2,11 +2,11 @@
 import Store from '../layouts/Store.astro';
 import CategoryChips from '../components/CategoryChips.astro';
 import PriceBands from '../components/PriceBands.astro';
+import KitTiles from '../components/KitTiles.astro';
 import ProductGrid from '../components/ProductGrid.astro';
 import Analytics from '../components/Analytics.astro';
 import Filter from '../components/Filter.astro';
 import { data } from '../lib/store';
-import { path } from '../lib/format';
 
 const { org } = data;
 const featured = data.products.filter((p) => p.featured);
@@ -24,6 +24,7 @@ const deals = org.settings.saleMode ? data.products.filter((p) => p.dealPriceInr
   </section>
   <CategoryChips categories={data.categories} />
   <PriceBands current={null} />
+  {org.settings.kitsFirst && <KitTiles items={data.collections} />}
   {deals.length > 0 && (
     <section class="section" data-unfiltered>
       <h2>{org.settings.saleTitle || 'Deals right now'}</h2>
@@ -36,19 +37,7 @@ const deals = org.settings.saleMode ? data.products.filter((p) => p.dealPriceInr
       <ProductGrid products={featured} />
     </section>
   )}
-  {data.collections.length > 0 && (
-    <section class="section" data-unfiltered>
-      <h2>Setups and video kits</h2>
-      <div class="tiles">
-        {data.collections.map((c) => (
-          <a class="tile" href={path(c.kind === 'kit' ? `/k/${c.slug}/` : `/collections/${c.slug}/`)}>
-            <strong>{c.name}</strong>
-            <span>{c.description}</span>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
+  {!org.settings.kitsFirst && <KitTiles items={data.collections} />}
   <section class="section" data-results>
     <h2 id="results-title">All products</h2>
     <ProductGrid products={data.products} />
