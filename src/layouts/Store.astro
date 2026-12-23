@@ -1,0 +1,48 @@
+---
+import '../styles/global.css';
+import { onAccent, path } from '../lib/format';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { org } = Astro.locals;
+const { title, description = org.tagline } = Astro.props;
+const q = Astro.url.searchParams.get('q') ?? '';
+const accent = org.settings.accent ?? '#6d5dfc';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{title ? `${title} · ${org.name}` : org.name}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title ?? org.name} />
+    <meta property="og:description" content={description} />
+    <slot name="head" />
+  </head>
+  <body style={`--accent:${accent};--on-accent:${onAccent(accent)}`}>
+    <header class="site-header">
+      {org.settings.notice && <p class="notice-strip">{org.settings.notice}</p>}
+      {org.settings.saleMode && <p class="sale-banner">{org.settings.saleTitle ?? 'Sale is live: check the deals'}</p>}
+      <div class="wrap">
+        <a class="brand" href={path('/')}>{org.name}</a>
+        <form class="search" action={path('/')} role="search">
+          <label class="visually-hidden" for="q">Search products</label>
+          <input id="q" name="q" type="search" placeholder="Search gear" value={q} autocomplete="off" />
+        </form>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>As an Amazon Associate I earn from qualifying purchases. Flipkart links are affiliate links too. Prices are shown as of when the product was added; check the store for today's price.</p>
+        <p>© {new Date().getFullYear()} {org.name} · Store by <a href="https://github.com/Gearshelf">Gearshelf</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

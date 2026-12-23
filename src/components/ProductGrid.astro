@@ -1,0 +1,9 @@
+---
+import type { Product } from '../lib/store/types';
+import ProductCard from './ProductCard.astro';
+interface Props { products: Product[]; empty?: string }
+const { products, empty = 'Nothing here yet.' } = Astro.props;
+---
+{products.length === 0
+  ? <p class="empty">{empty}</p>
+  : <div class="grid">{products.map((p) => <ProductCard product={p} />)}</div>}

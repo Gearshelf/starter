@@ -1,0 +1,25 @@
+---
+import Store from '../../layouts/Store.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import Analytics from '../../components/Analytics.astro';
+import { data } from '../../lib/store';
+import { path } from '../../lib/format';
+
+type C = (typeof data.collections)[number];
+export const getStaticPaths = () =>
+  data.collections.filter((c) => c.kind === 'kit').map((collection) => ({ params: { slug: collection.slug }, props: { collection } }));
+const { collection } = Astro.props as { collection: C };
+---
+<Store title={collection.name} description={collection.description}>
+  <Analytics slot="head" />
+  <a class="back" href={path('/')}>← Back to {data.org.name}</a>
+  <section class="hero">
+    <h1>{collection.name}</h1>
+    <p>{collection.description}</p>
+    {collection.videoUrl && <div class="socials"><a class="chip" href={collection.videoUrl} rel="noopener">▶ Watch the video</a></div>}
+  </section>
+  <section class="section">
+    <h2>{collection.products.length} products</h2>
+    <ProductGrid products={collection.products} />
+  </section>
+</Store>

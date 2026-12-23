@@ -1,0 +1,10 @@
+---
+import Store from '../layouts/Store.astro';
+import { path } from '../lib/format';
+---
+<Store title="Not found">
+  <section class="hero">
+    <h1>That page isn't here</h1>
+    <p>The product may have been removed. <a href={path('/')}>Browse the store</a>.</p>
+  </section>
+</Store>

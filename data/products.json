@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "anc-headphones",
+    "title": "Wireless ANC headphones",
+    "summary": "30-hour battery, strong noise cancelling, comfy for long flights.",
+    "body": "30-hour battery, strong noise cancelling, comfy for long flights.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 8999,
+    "dealPrice": 6999,
+    "category": "audio",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Wireless%20ANC%20headphones&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Wireless%20ANC%20headphones&affid=demo"
+    }
+  },
+  {
+    "slug": "tws-earbuds",
+    "title": "Budget TWS earbuds",
+    "summary": "Punchy sound and low latency mode for games, under ₹2,000.",
+    "body": "Punchy sound and low latency mode for games, under ₹2,000.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 1799,
+    "category": "audio",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Budget%20TWS%20earbuds&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Budget%20TWS%20earbuds&affid=demo"
+    }
+  },
+  {
+    "slug": "usb-c-dac",
+    "title": "Pocket USB-C DAC",
+    "summary": "Clean output for wired IEMs straight from your phone.",
+    "body": "Clean output for wired IEMs straight from your phone.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 2499,
+    "category": "audio",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Pocket%20USB-C%20DAC&tag=demo-21"
+    }
+  },
+  {
+    "slug": "gan-charger-65w",
+    "title": "65W GaN charger, 3 ports",
+    "summary": "Charges a laptop, phone and earbuds from one plug.",
+    "body": "Charges a laptop, phone and earbuds from one plug.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 2999,
+    "dealPrice": 2299,
+    "category": "charging",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=65W%20GaN%20charger%2C%203%20ports&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=65W%20GaN%20charger%2C%203%20ports&affid=demo"
+    }
+  },
+  {
+    "slug": "power-bank-20k",
+    "title": "20,000 mAh power bank",
+    "summary": "22.5W fast charging, two phones from one charge.",
+    "body": "22.5W fast charging, two phones from one charge.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 1599,
+    "category": "charging",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=20%2C000%20mAh%20power%20bank&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=20%2C000%20mAh%20power%20bank&affid=demo"
+    }
+  },
+  {
+    "slug": "magnetic-charger",
+    "title": "Magnetic wireless charger",
+    "summary": "Snaps on, 15W, works through most cases.",
+    "body": "Snaps on, 15W, works through most cases.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 1299,
+    "category": "charging",
+    "featured": false,
+    "image": "",
+    "links": {
+      "flipkart": "https://www.flipkart.com/search?q=Magnetic%20wireless%20charger&affid=demo"
+    }
+  },
+  {
+    "slug": "mech-keyboard",
+    "title": "Hot-swap mechanical keyboard",
+    "summary": "75% layout, pre-lubed switches, wired and Bluetooth.",
+    "body": "75% layout, pre-lubed switches, wired and Bluetooth.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 5499,
+    "category": "desk",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Hot-swap%20mechanical%20keyboard&tag=demo-21"
+    }
+  },
+  {
+    "slug": "monitor-light",
+    "title": "Monitor light bar",
+    "summary": "No screen glare, auto brightness, frees desk space.",
+    "body": "No screen glare, auto brightness, frees desk space.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 2199,
+    "category": "desk",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Monitor%20light%20bar&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Monitor%20light%20bar&affid=demo"
+    }
+  },
+  {
+    "slug": "laptop-stand",
+    "title": "Aluminium laptop stand",
+    "summary": "Six heights, folds flat, keeps your neck happy.",
+    "body": "Six heights, folds flat, keeps your neck happy.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 999,
+    "category": "desk",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Aluminium%20laptop%20stand&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Aluminium%20laptop%20stand&affid=demo"
+    }
+  },
+  {
+    "slug": "phone-gimbal",
+    "title": "Phone gimbal",
+    "summary": "3-axis stabiliser with face tracking for reels.",
+    "body": "3-axis stabiliser with face tracking for reels.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 6999,
+    "category": "phone",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Phone%20gimbal&tag=demo-21"
+    }
+  },
+  {
+    "slug": "clip-mic",
+    "title": "Wireless clip-on mic kit",
+    "summary": "Two mics, USB-C receiver, noise reduction.",
+    "body": "Two mics, USB-C receiver, noise reduction.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 3499,
+    "category": "phone",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Wireless%20clip-on%20mic%20kit&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Wireless%20clip-on%20mic%20kit&affid=demo"
+    }
+  },
+  {
+    "slug": "smart-plug",
+    "title": "Wi-Fi smart plug, 2-pack",
+    "summary": "Schedules and energy monitoring, no hub needed.",
+    "body": "Schedules and energy monitoring, no hub needed.\n\nWhy I picked it: it has been in my daily kit for months.",
+    "price": 1199,
+    "category": "smart-home",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Wi-Fi%20smart%20plug%2C%202-pack&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Wi-Fi%20smart%20plug%2C%202-pack&affid=demo"
+    }
+  }
+]
