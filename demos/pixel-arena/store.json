@@ -1,0 +1,55 @@
+{
+  "name": "Pixel Arena",
+  "tagline": "The gaming and stream setup from my channel, piece by piece.",
+  "accent": "#00e5ff",
+  "theme": "neon",
+  "layout": "grid",
+  "kitsFirst": true,
+  "instagram": "https://instagram.com/",
+  "youtube": "https://youtube.com/",
+  "saleMode": false,
+  "saleTitle": "",
+  "notice": "Demo store with placeholder products, made with Gearshelf Starter.",
+  "goatcounter": "",
+  "categories": [
+    {
+      "slug": "gear",
+      "name": "Gaming gear"
+    },
+    {
+      "slug": "stream",
+      "name": "Streaming"
+    },
+    {
+      "slug": "desk",
+      "name": "Desk and chair"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "my-stream-setup",
+      "name": "My stream setup",
+      "kind": "kit",
+      "description": "Everything you see in my live streams.",
+      "video": "https://youtube.com/",
+      "products": [
+        "usb-capture-card",
+        "key-light-panel",
+        "hot-swap-mechanical-keyboard",
+        "open-back-gaming-headset"
+      ]
+    },
+    {
+      "slug": "budget-starter-kit",
+      "name": "Budget starter kit",
+      "kind": "collection",
+      "description": "Good gear that costs under ₹5,000 each.",
+      "products": [
+        "wireless-gaming-mouse",
+        "wireless-controller",
+        "rgb-light-bars-pair",
+        "gas-spring-monitor-arm"
+      ]
+    }
+  ]
+}

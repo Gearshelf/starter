@@ -1,0 +1,53 @@
+{
+  "name": "Rep Ready",
+  "tagline": "Home workout gear I train with every day.",
+  "accent": "#e8481f",
+  "theme": "playful",
+  "layout": "grid",
+  "kitsFirst": true,
+  "instagram": "https://instagram.com/",
+  "youtube": "https://youtube.com/",
+  "saleMode": false,
+  "saleTitle": "",
+  "notice": "Demo store with placeholder products, made with Gearshelf Starter.",
+  "goatcounter": "",
+  "categories": [
+    {
+      "slug": "strength",
+      "name": "Strength"
+    },
+    {
+      "slug": "mobility",
+      "name": "Mobility"
+    },
+    {
+      "slug": "tech",
+      "name": "Tracking"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "30-day-home-workout-kit",
+      "name": "30-day home workout kit",
+      "kind": "kit",
+      "description": "Everything for my 30-day challenge video.",
+      "video": "https://youtube.com/",
+      "products": [
+        "adjustable-dumbbells-pair",
+        "resistance-bands-set",
+        "6-mm-yoga-mat"
+      ]
+    },
+    {
+      "slug": "recovery-corner",
+      "name": "Recovery corner",
+      "kind": "collection",
+      "description": "What I use on rest days.",
+      "products": [
+        "high-density-foam-roller",
+        "6-mm-yoga-mat",
+        "steel-shaker-bottle"
+      ]
+    }
+  ]
+}

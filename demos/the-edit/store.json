@@ -1,0 +1,54 @@
+{
+  "name": "The Edit",
+  "tagline": "A short list of things I wear and carry, season after season.",
+  "accent": "#8a3b2e",
+  "theme": "editorial",
+  "layout": "magazine",
+  "instagram": "https://instagram.com/",
+  "youtube": "https://youtube.com/",
+  "saleMode": false,
+  "saleTitle": "",
+  "notice": "Demo store with placeholder products, made with Gearshelf Starter.",
+  "goatcounter": "",
+  "categories": [
+    {
+      "slug": "wear",
+      "name": "Wear"
+    },
+    {
+      "slug": "carry",
+      "name": "Carry"
+    },
+    {
+      "slug": "details",
+      "name": "Details"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "my-travel-capsule",
+      "name": "My travel capsule",
+      "kind": "kit",
+      "description": "What I packed for the ten-day trip video.",
+      "video": "https://youtube.com/",
+      "products": [
+        "white-leather-sneakers",
+        "linen-shirt",
+        "heavy-canvas-tote",
+        "polarised-sunglasses"
+      ]
+    },
+    {
+      "slug": "gifts-under-3-000",
+      "name": "Gifts under ₹3,000",
+      "kind": "collection",
+      "description": "Easy wins for birthdays.",
+      "products": [
+        "slim-leather-wallet",
+        "silk-blend-scarf",
+        "everyday-eau-de-parfum",
+        "linen-shirt"
+      ]
+    }
+  ]
+}

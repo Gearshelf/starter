@@ -64,6 +64,18 @@ npm run verify   # type check, tests, production build
 
 Node 22.12 or newer.
 
+## Change the look
+
+In `data/store.json`:
+
+- `"theme"`: `classic` (default), `bold`, `minimal`, `neon` (always dark), `playful` or `editorial`.
+- `"layout"`: `grid` (default), `list` or `magazine` (the first product shown big).
+- `"kitsFirst": true` puts your kits and setups above the product picks.
+
+See all of them in the [demo stores](https://gearshelf.github.io/www/). Their data is in `demos/`; preview one with
+`DATA_DIR=demos/pixel-arena npm run dev`, or build them all into `dist-demos/` with
+`BASE_PATH=/www/ npm run build:demos`. You can delete `demos/` in your own copy.
+
 ## Analytics (optional, free)
 
 Set `"goatcounter": "<your-code>"` in `data/store.json` after creating a free account at goatcounter.com. Page views and

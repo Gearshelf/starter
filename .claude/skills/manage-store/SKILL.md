@@ -8,7 +8,8 @@ description: Add, edit, hide or remove products, categories, video kits and setu
 All store content lives in two files. Nothing else needs editing for content changes.
 
 - `data/store.json`: store name, tagline, `accent` colour (`#rrggbb`), `instagram`/`youtube` links, `saleMode`,
-  `saleTitle`, `notice`, optional `goatcounter` code, `categories` and `collections` (video kits and setups).
+  `saleTitle`, `notice`, optional `goatcounter` code, `theme` (classic, bold, minimal, neon, playful, editorial),
+  `layout` (grid, list, magazine), `kitsFirst`, `categories` and `collections` (video kits and setups).
 - `data/products.json`: one object per product.
 
 ## Product fields

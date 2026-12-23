@@ -1,5 +1,18 @@
 {
   "extends": "astro/tsconfigs/strict",
-  "include": [".astro/types.d.ts", "src", "test"],
-  "exclude": ["dist"]
+  "compilerOptions": {
+    "paths": {
+      "@data/*": [
+        "./data/*"
+      ]
+    }
+  },
+  "include": [
+    ".astro/types.d.ts",
+    "src",
+    "test"
+  ],
+  "exclude": [
+    "dist"
+  ]
 }

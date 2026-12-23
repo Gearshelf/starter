@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "gooseneck-pour-over-kettle",
+    "title": "Gooseneck pour-over kettle",
+    "summary": "Slow, steady pour for my morning coffee.",
+    "body": "Slow, steady pour for my morning coffee.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 3499,
+    "category": "kitchen",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Gooseneck%20pour-over%20kettle&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Gooseneck%20pour-over%20kettle&affid=demo"
+    }
+  },
+  {
+    "slug": "pre-seasoned-cast-iron-pan",
+    "title": "Pre-seasoned cast iron pan",
+    "summary": "Heavy, even heat; it will outlive me.",
+    "body": "Heavy, even heat; it will outlive me.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1899,
+    "dealPrice": 1499,
+    "category": "kitchen",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Pre-seasoned%20cast%20iron%20pan&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Pre-seasoned%20cast%20iron%20pan&affid=demo"
+    }
+  },
+  {
+    "slug": "8-inch-chef-knife",
+    "title": "8-inch chef knife",
+    "summary": "Holds an edge and feels balanced.",
+    "body": "Holds an edge and feels balanced.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 2999,
+    "category": "kitchen",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=8-inch%20chef%20knife&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=8-inch%20chef%20knife&affid=demo"
+    }
+  },
+  {
+    "slug": "bamboo-cutting-board",
+    "title": "Bamboo cutting board",
+    "summary": "Kind to knives, easy to oil.",
+    "body": "Kind to knives, easy to oil.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 899,
+    "category": "kitchen",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Bamboo%20cutting%20board&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Bamboo%20cutting%20board&affid=demo"
+    }
+  },
+  {
+    "slug": "linen-kitchen-towels-set-of-4",
+    "title": "Linen kitchen towels (set of 4)",
+    "summary": "Soft, fast-drying, look better with age.",
+    "body": "Soft, fast-drying, look better with age.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1199,
+    "category": "living",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Linen%20kitchen%20towels%20(set%20of%204)&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Linen%20kitchen%20towels%20(set%20of%204)&affid=demo"
+    }
+  },
+  {
+    "slug": "ceramic-table-lamp",
+    "title": "Ceramic table lamp",
+    "summary": "Warm light for the evening corner.",
+    "body": "Warm light for the evening corner.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 3999,
+    "dealPrice": 3299,
+    "category": "living",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Ceramic%20table%20lamp&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Ceramic%20table%20lamp&affid=demo"
+    }
+  },
+  {
+    "slug": "glass-storage-jars-set-of-6",
+    "title": "Glass storage jars (set of 6)",
+    "summary": "Airtight; the pantry shelf in my videos.",
+    "body": "Airtight; the pantry shelf in my videos.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1499,
+    "category": "storage",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Glass%20storage%20jars%20(set%20of%206)&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Glass%20storage%20jars%20(set%20of%206)&affid=demo"
+    }
+  },
+  {
+    "slug": "woven-storage-baskets",
+    "title": "Woven storage baskets",
+    "summary": "Hide the clutter, look nice on open shelves.",
+    "body": "Hide the clutter, look nice on open shelves.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1799,
+    "category": "storage",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Woven%20storage%20baskets&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Woven%20storage%20baskets&affid=demo"
+    }
+  }
+]

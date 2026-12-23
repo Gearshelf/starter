@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "adjustable-dumbbells-pair",
+    "title": "Adjustable dumbbells (pair)",
+    "summary": "From 2.5 to 24 kg with one twist.",
+    "body": "From 2.5 to 24 kg with one twist.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 14999,
+    "dealPrice": 12999,
+    "category": "strength",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Adjustable%20dumbbells%20(pair)&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Adjustable%20dumbbells%20(pair)&affid=demo"
+    }
+  },
+  {
+    "slug": "resistance-bands-set",
+    "title": "Resistance bands set",
+    "summary": "Five levels, travel with me everywhere.",
+    "body": "Five levels, travel with me everywhere.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1299,
+    "category": "strength",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Resistance%20bands%20set&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Resistance%20bands%20set&affid=demo"
+    }
+  },
+  {
+    "slug": "speed-jump-rope",
+    "title": "Speed jump rope",
+    "summary": "Bearings make double-unders easy.",
+    "body": "Bearings make double-unders easy.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 699,
+    "category": "strength",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Speed%20jump%20rope&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Speed%20jump%20rope&affid=demo"
+    }
+  },
+  {
+    "slug": "6-mm-yoga-mat",
+    "title": "6 mm yoga mat",
+    "summary": "Grippy even when I sweat.",
+    "body": "Grippy even when I sweat.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1999,
+    "dealPrice": 1599,
+    "category": "mobility",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=6%20mm%20yoga%20mat&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=6%20mm%20yoga%20mat&affid=demo"
+    }
+  },
+  {
+    "slug": "high-density-foam-roller",
+    "title": "High-density foam roller",
+    "summary": "My post-run recovery tool.",
+    "body": "My post-run recovery tool.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 999,
+    "category": "mobility",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=High-density%20foam%20roller&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=High-density%20foam%20roller&affid=demo"
+    }
+  },
+  {
+    "slug": "steel-shaker-bottle",
+    "title": "Steel shaker bottle",
+    "summary": "No smell, no leaks.",
+    "body": "No smell, no leaks.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 799,
+    "category": "tech",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Steel%20shaker%20bottle&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Steel%20shaker%20bottle&affid=demo"
+    }
+  },
+  {
+    "slug": "fitness-smartwatch",
+    "title": "Fitness smartwatch",
+    "summary": "Heart rate, GPS and a week of battery.",
+    "body": "Heart rate, GPS and a week of battery.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 8999,
+    "dealPrice": 7499,
+    "category": "tech",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Fitness%20smartwatch&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Fitness%20smartwatch&affid=demo"
+    }
+  },
+  {
+    "slug": "running-shoes",
+    "title": "Running shoes",
+    "summary": "Cushioned daily trainer I log my miles in.",
+    "body": "Cushioned daily trainer I log my miles in.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 6999,
+    "category": "tech",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Running%20shoes&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Running%20shoes&affid=demo"
+    }
+  }
+]
