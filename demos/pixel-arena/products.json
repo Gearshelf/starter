@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "wireless-gaming-mouse",
+    "title": "Wireless gaming mouse",
+    "summary": "58 g, 4K polling, lasts a full week of play.",
+    "body": "58 g, 4K polling, lasts a full week of play.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 4999,
+    "dealPrice": 3999,
+    "category": "gear",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Wireless%20gaming%20mouse&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Wireless%20gaming%20mouse&affid=demo"
+    }
+  },
+  {
+    "slug": "hot-swap-mechanical-keyboard",
+    "title": "Hot-swap mechanical keyboard",
+    "summary": "Linear switches, gasket mount, the one on my stream.",
+    "body": "Linear switches, gasket mount, the one on my stream.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 6499,
+    "category": "gear",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Hot-swap%20mechanical%20keyboard&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Hot-swap%20mechanical%20keyboard&affid=demo"
+    }
+  },
+  {
+    "slug": "open-back-gaming-headset",
+    "title": "Open-back gaming headset",
+    "summary": "Wide soundstage for footsteps; comfy for long sessions.",
+    "body": "Wide soundstage for footsteps; comfy for long sessions.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 7999,
+    "dealPrice": 6499,
+    "category": "gear",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Open-back%20gaming%20headset&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Open-back%20gaming%20headset&affid=demo"
+    }
+  },
+  {
+    "slug": "wireless-controller",
+    "title": "Wireless controller",
+    "summary": "Hall-effect sticks, so no drift.",
+    "body": "Hall-effect sticks, so no drift.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 4499,
+    "category": "gear",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Wireless%20controller&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Wireless%20controller&affid=demo"
+    }
+  },
+  {
+    "slug": "usb-capture-card",
+    "title": "USB capture card",
+    "summary": "4K60 passthrough for console streams.",
+    "body": "4K60 passthrough for console streams.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 9999,
+    "category": "stream",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=USB%20capture%20card&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=USB%20capture%20card&affid=demo"
+    }
+  },
+  {
+    "slug": "key-light-panel",
+    "title": "Key light panel",
+    "summary": "Soft, even light on my face without glare.",
+    "body": "Soft, even light on my face without glare.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 5499,
+    "dealPrice": 4299,
+    "category": "stream",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Key%20light%20panel&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Key%20light%20panel&affid=demo"
+    }
+  },
+  {
+    "slug": "rgb-light-bars-pair",
+    "title": "RGB light bars (pair)",
+    "summary": "Sync to the screen; the glow behind my monitor.",
+    "body": "Sync to the screen; the glow behind my monitor.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 2999,
+    "category": "desk",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=RGB%20light%20bars%20(pair)&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=RGB%20light%20bars%20(pair)&affid=demo"
+    }
+  },
+  {
+    "slug": "gas-spring-monitor-arm",
+    "title": "Gas spring monitor arm",
+    "summary": "Frees the desk and fits a 32-inch screen.",
+    "body": "Frees the desk and fits a 32-inch screen.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 3499,
+    "category": "desk",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Gas%20spring%20monitor%20arm&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Gas%20spring%20monitor%20arm&affid=demo"
+    }
+  }
+]

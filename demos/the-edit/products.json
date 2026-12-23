@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "white-leather-sneakers",
+    "title": "White leather sneakers",
+    "summary": "Clean, minimal, go with everything.",
+    "body": "Clean, minimal, go with everything.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 5999,
+    "dealPrice": 4799,
+    "category": "wear",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=White%20leather%20sneakers&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=White%20leather%20sneakers&affid=demo"
+    }
+  },
+  {
+    "slug": "linen-shirt",
+    "title": "Linen shirt",
+    "summary": "Breathes in the heat, softens with every wash.",
+    "body": "Breathes in the heat, softens with every wash.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 2499,
+    "category": "wear",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Linen%20shirt&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Linen%20shirt&affid=demo"
+    }
+  },
+  {
+    "slug": "heavy-canvas-tote",
+    "title": "Heavy canvas tote",
+    "summary": "Laptop, lunch and a book, every day.",
+    "body": "Laptop, lunch and a book, every day.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1499,
+    "category": "carry",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Heavy%20canvas%20tote&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Heavy%20canvas%20tote&affid=demo"
+    }
+  },
+  {
+    "slug": "slim-leather-wallet",
+    "title": "Slim leather wallet",
+    "summary": "Six cards and a few notes, no bulk.",
+    "body": "Six cards and a few notes, no bulk.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1999,
+    "category": "carry",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Slim%20leather%20wallet&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Slim%20leather%20wallet&affid=demo"
+    }
+  },
+  {
+    "slug": "minimal-analog-watch",
+    "title": "Minimal analog watch",
+    "summary": "A plain dial I never get tired of.",
+    "body": "A plain dial I never get tired of.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 6999,
+    "dealPrice": 5499,
+    "category": "details",
+    "featured": true,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Minimal%20analog%20watch&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Minimal%20analog%20watch&affid=demo"
+    }
+  },
+  {
+    "slug": "polarised-sunglasses",
+    "title": "Polarised sunglasses",
+    "summary": "Light frames, real UV protection.",
+    "body": "Light frames, real UV protection.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 3499,
+    "category": "details",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Polarised%20sunglasses&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Polarised%20sunglasses&affid=demo"
+    }
+  },
+  {
+    "slug": "silk-blend-scarf",
+    "title": "Silk-blend scarf",
+    "summary": "One piece that changes a plain outfit.",
+    "body": "One piece that changes a plain outfit.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 1799,
+    "category": "details",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Silk-blend%20scarf&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Silk-blend%20scarf&affid=demo"
+    }
+  },
+  {
+    "slug": "everyday-eau-de-parfum",
+    "title": "Everyday eau de parfum",
+    "summary": "Fresh and quiet, right for the office.",
+    "body": "Fresh and quiet, right for the office.\n\nWhy I picked it: it has been in my daily routine for months.",
+    "price": 2999,
+    "category": "details",
+    "featured": false,
+    "image": "",
+    "links": {
+      "amazon": "https://www.amazon.in/s?k=Everyday%20eau%20de%20parfum&tag=demo-21",
+      "flipkart": "https://www.flipkart.com/search?q=Everyday%20eau%20de%20parfum&affid=demo"
+    }
+  }
+]

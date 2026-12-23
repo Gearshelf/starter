@@ -137,3 +137,80 @@ a { color: inherit; }
 .chips + .chips { padding-top: 0; margin-top: -.5rem; }
 .app-hint { font-size: .9rem; color: var(--muted); margin: -.4rem 0 1rem; }
 .notice-strip { margin: 0; padding: .4rem 1rem; text-align: center; font-size: .82rem; background: var(--surface-2); color: var(--text); }
+
+/* Themes: a store picks one in settings; "classic" is the default look above. */
+[data-theme='bold'] { --radius: 22px; }
+[data-theme='bold'] .hero {
+  margin-top: 1rem; padding: 2.5rem 1.5rem; border-radius: var(--radius); color: var(--on-accent);
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #000));
+}
+[data-theme='bold'] .hero p { color: inherit; opacity: .92; }
+[data-theme='bold'] .hero .chip { background: color-mix(in srgb, var(--on-accent) 16%, transparent); border-color: transparent; color: inherit; }
+[data-theme='bold'] .btn { border-radius: 999px; }
+[data-theme='minimal'] { --radius: 6px; }
+[data-theme='minimal'] h1, [data-theme='minimal'] h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 600; letter-spacing: 0; }
+[data-theme='minimal'] .thumb .ph { background: var(--surface-2); color: var(--muted); }
+[data-theme='minimal'] .tile { background: var(--surface); }
+[data-theme='minimal'] .card:hover { transform: none; box-shadow: none; border-color: var(--text); }
+
+/* Neon: always dark with a glowing accent (gaming and desk-setup stores). */
+[data-theme='neon'] {
+  color-scheme: dark; --radius: 10px;
+  --bg: #07080d; --surface: #10121b; --surface-2: #191c29; --line: #272b3e;
+}
+[data-theme='neon'] .hero {
+  margin-top: 1rem; padding: 3rem 1.5rem 2.5rem; border-radius: var(--radius);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 60%), var(--surface);
+}
+[data-theme='neon'] .hero h1 { text-transform: uppercase; letter-spacing: .05em; }
+[data-theme='neon'] .thumb .ph { background: linear-gradient(135deg, #10121b, color-mix(in srgb, var(--accent) 45%, #10121b)); color: #fff; }
+@media (hover: hover) {
+  [data-theme='neon'] .card:hover, [data-theme='neon'] .tile:hover {
+    border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 0 28px color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+}
+
+/* Playful: soft tinted hero, pill controls, thick rounded cards (fitness, lifestyle). */
+[data-theme='playful'] { --radius: 24px; }
+[data-theme='playful'] h1, [data-theme='playful'] h2, [data-theme='playful'] .brand {
+  font-family: ui-rounded, 'SF Pro Rounded', 'Arial Rounded MT Bold', system-ui, sans-serif; font-weight: 800;
+}
+[data-theme='playful'] .hero {
+  margin-top: 1rem; padding: 2rem 1.5rem; border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+}
+[data-theme='playful'] .chip, [data-theme='playful'] .btn { border-radius: 999px; border-width: 2px; }
+[data-theme='playful'] .card, [data-theme='playful'] .tile { border-width: 2px; }
+
+/* Editorial: paper tones, serif headlines, borderless cards (fashion, books, home). */
+[data-theme='editorial'] {
+  --radius: 0;
+  --bg: light-dark(#fbf8f3, #14120f); --surface: light-dark(#fffdf9, #1c1a16);
+  --surface-2: light-dark(#f0ebe2, #2a2620); --line: light-dark(#e3dccf, #36312a);
+}
+[data-theme='editorial'] h1, [data-theme='editorial'] h3, [data-theme='editorial'] .brand, [data-theme='editorial'] .tile strong {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; font-weight: 500; letter-spacing: 0;
+}
+[data-theme='editorial'] .brand::before { display: none; }
+[data-theme='editorial'] .hero { text-align: center; padding-block: 3rem 2rem; border-bottom: 1px solid var(--line); margin-bottom: 1rem; }
+[data-theme='editorial'] .hero h1 { font-size: clamp(2.4rem, 8vw, 4.4rem); font-style: italic; }
+[data-theme='editorial'] .socials, [data-theme='editorial'] .chips { justify-content: center; }
+[data-theme='editorial'] .section h2 { text-transform: uppercase; font-size: .8rem; letter-spacing: .2em; color: var(--muted); }
+[data-theme='editorial'] .card { background: transparent; border: 0; }
+[data-theme='editorial'] .card .body { padding-inline: 0; }
+[data-theme='editorial'] .thumb .ph { background: var(--surface-2); color: var(--muted); font-family: Georgia, serif; font-style: italic; font-weight: 400; }
+@media (hover: hover) { [data-theme='editorial'] .card:hover { transform: none; box-shadow: none; } [data-theme='editorial'] .card:hover h3 { text-decoration: underline; } }
+
+/* Layouts: how product lists are arranged; "grid" is the default above. */
+[data-layout='list'] .grid { grid-template-columns: 1fr; gap: .6rem; }
+[data-layout='list'] .card { flex-direction: row; align-items: center; }
+[data-layout='list'] .card .thumb { width: clamp(96px, 30%, 200px); flex: none; }
+[data-layout='list'] .card .body { flex: 1; }
+@media (min-width: 760px) { [data-layout='list'] .grid { grid-template-columns: repeat(2, 1fr); } }
+[data-layout='magazine'] .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); grid-auto-flow: dense; gap: 1.25rem; }
+@media (min-width: 640px) {
+  [data-layout='magazine'] .grid > .card:first-child { grid-column: span 2; grid-row: span 2; }
+  [data-layout='magazine'] .grid > .card:first-child .thumb { aspect-ratio: auto; flex: 1; }
+  [data-layout='magazine'] .grid > .card:first-child h3 { font-size: 1.35rem; }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Slow Home",
+  "tagline": "Calm, useful things for the kitchen and home.",
+  "accent": "#2f6f5e",
+  "theme": "minimal",
+  "layout": "list",
+  "instagram": "https://instagram.com/",
+  "youtube": "https://youtube.com/",
+  "saleMode": false,
+  "saleTitle": "",
+  "notice": "Demo store with placeholder products, made with Gearshelf Starter.",
+  "goatcounter": "",
+  "categories": [
+    {
+      "slug": "kitchen",
+      "name": "Kitchen"
+    },
+    {
+      "slug": "living",
+      "name": "Living"
+    },
+    {
+      "slug": "storage",
+      "name": "Storage"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "my-morning-coffee-kit",
+      "name": "My morning coffee kit",
+      "kind": "kit",
+      "description": "The tools from my pour-over reel.",
+      "video": "https://youtube.com/",
+      "products": [
+        "gooseneck-pour-over-kettle",
+        "bamboo-cutting-board"
+      ]
+    },
+    {
+      "slug": "pantry-makeover",
+      "name": "Pantry makeover",
+      "kind": "collection",
+      "description": "What I used to sort my pantry.",
+      "products": [
+        "glass-storage-jars-set-of-6",
+        "woven-storage-baskets",
+        "linen-kitchen-towels-set-of-4"
+      ]
+    }
+  ]
+}

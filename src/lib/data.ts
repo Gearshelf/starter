@@ -1,4 +1,4 @@
-import type { Category, Collection, Merchant, Org, Product } from './store/types';
+import { LAYOUTS, THEMES, type Category, type Collection, type Layout, type Merchant, type Org, type Product, type Theme } from './store/types';
 import { MERCHANTS, cleanAffiliateUrl, slugify } from './validate';
 
 export interface StoreFile {
@@ -11,6 +11,9 @@ export interface StoreFile {
   saleTitle?: string;
   notice?: string;
   goatcounter?: string;
+  theme?: string;
+  layout?: string;
+  kitsFirst?: boolean;
   categories?: { slug: string; name: string }[];
   collections?: { slug: string; name: string; kind?: 'kit' | 'collection'; description?: string; video?: string; products: string[] }[];
 }
@@ -84,6 +87,8 @@ export function parseData(store: StoreFile, files: ProductFile[]): StoreData {
       description: c.description ?? '', videoUrl, products: c.products.flatMap((s) => bySlug.get(s) ?? []),
     };
   });
+  if (store.theme && !(THEMES as readonly string[]).includes(store.theme)) errors.push(`store.json: "theme" must be one of ${THEMES.join(', ')}.`);
+  if (store.layout && !(LAYOUTS as readonly string[]).includes(store.layout)) errors.push(`store.json: "layout" must be one of ${LAYOUTS.join(', ')}.`);
   if (errors.length) throw new Error(`Fix your store data:\n- ${errors.join('\n- ')}`);
   const url = (u?: string) => (u ? cleanAffiliateUrl('other', u) ?? undefined : undefined);
   return {
@@ -92,6 +97,7 @@ export function parseData(store: StoreFile, files: ProductFile[]): StoreData {
       settings: {
         accent: /^#[0-9a-f]{6}$/i.test(store.accent ?? '') ? store.accent : '#6d5dfc', instagram: url(store.instagram), youtube: url(store.youtube),
         saleMode: !!store.saleMode, saleTitle: store.saleTitle || undefined, notice: store.notice || undefined,
+        theme: (store.theme as Theme) || undefined, layout: (store.layout as Layout) || undefined, kitsFirst: !!store.kitsFirst,
       },
     },
     goatcounter: /^[a-z0-9-]+$/.test(store.goatcounter ?? '') ? (store.goatcounter as string) : '',

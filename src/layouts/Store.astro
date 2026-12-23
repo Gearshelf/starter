@@ -23,7 +23,7 @@ const accent = org.settings.accent ?? '#6d5dfc';
     <meta property="og:description" content={description} />
     <slot name="head" />
   </head>
-  <body style={`--accent:${accent};--on-accent:${onAccent(accent)}`}>
+  <body data-theme={org.settings.theme ?? 'classic'} data-layout={org.settings.layout ?? 'grid'} style={`--accent:${accent};--on-accent:${onAccent(accent)}`}>
     <header class="site-header">
       {org.settings.notice && <p class="notice-strip">{org.settings.notice}</p>}
       {org.settings.saleMode && <p class="sale-banner">{org.settings.saleTitle ?? 'Sale is live: check the deals'}</p>}
