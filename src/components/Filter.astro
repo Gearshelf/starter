@@ -1,0 +1,24 @@
+---
+// Search and price bands on a static site: hide the cards that don't match ?q= and ?max=.
+---
+<p class="empty" id="no-results" hidden>No products match. <a href="?">Show everything</a>.</p>
+<script>
+  const params = new URLSearchParams(location.search);
+  const q = (params.get('q') ?? '').trim().toLowerCase();
+  const max = Number(params.get('max')) || 0;
+  if (q || max) {
+    const input = document.querySelector<HTMLInputElement>('#q');
+    if (input) input.value = q;
+    for (const el of document.querySelectorAll<HTMLElement>('[data-unfiltered]')) el.hidden = true;
+    const title = document.querySelector<HTMLElement>('#results-title');
+    if (title) title.textContent = q ? `Results for “${q}”` : `Under ₹${max.toLocaleString('en-IN')}`;
+    let shown = 0;
+    for (const card of document.querySelectorAll<HTMLElement>('[data-results] .card')) {
+      const price = Number(card.dataset.price) || 0;
+      const match = (!q || (card.dataset.title ?? '').includes(q)) && (!max || (price > 0 && price <= max));
+      (card.parentElement?.tagName === 'LI' ? card.parentElement : card).hidden = !match;
+      if (match) shown++;
+    }
+    document.querySelector<HTMLElement>('#no-results')!.hidden = shown > 0;
+  }
+</script>

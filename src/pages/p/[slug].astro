@@ -1,0 +1,42 @@
+---
+import Store from '../../layouts/Store.astro';
+import ProductImage from '../../components/ProductImage.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import Price from '../../components/Price.astro';
+import Analytics from '../../components/Analytics.astro';
+import { data } from '../../lib/store';
+import { merchantName, path } from '../../lib/format';
+import type { Product } from '../../lib/store/types';
+
+export const getStaticPaths = () => data.products.map((product) => ({ params: { slug: product.slug }, props: { product } }));
+const { product } = Astro.props as { product: Product };
+const { org } = data;
+const related = data.products.filter((p) => p.categoryId && p.categoryId === product.categoryId && p.id !== product.id).slice(0, 4);
+---
+<Store title={product.title} description={product.summary}>
+  <Analytics slot="head" />
+  <a class="back" href={path('/')}>← Back to {org.name}</a>
+  <article class="product">
+    <ProductImage product={product} eager />
+    <div>
+      <h1>{product.title}</h1>
+      {(product.priceInr != null || product.dealPriceInr != null) && (
+        <p class="price"><Price price={product.priceInr} deal={product.dealPriceInr} sale={!!org.settings.saleMode} /><small>Price when added. Tap through for today's price.</small></p>
+      )}
+      <div class="buy">
+        {product.links.map((l) => (
+          <a class={`btn ${l.merchant}`} href={l.url} rel="sponsored nofollow noopener" data-goatcounter-click={`buy-${l.merchant}-${product.slug}`}>
+            <span>{l.label || `Buy on ${merchantName(l.merchant)}`}</span>
+          </a>
+        ))}
+      </div>
+      <p class="prose">{product.body || product.summary}</p>
+    </div>
+  </article>
+  {related.length > 0 && (
+    <section class="section">
+      <div class="section-head"><h2>More like this</h2><a href={path('/')}>See all</a></div>
+      <ProductGrid products={related} />
+    </section>
+  )}
+</Store>

@@ -1,0 +1,20 @@
+---
+import type { Product } from '../lib/store/types';
+import ProductImage from './ProductImage.astro';
+import Price from './Price.astro';
+import { merchantName, path } from '../lib/format';
+interface Props { product: Product; href?: string }
+const { product, href = path(`/p/${product.slug}`) } = Astro.props;
+const sale = !!Astro.locals.org.settings.saleMode;
+const price = (sale ? product.dealPriceInr : null) ?? product.priceInr;
+---
+<article class="card" data-title={product.title.toLowerCase()} data-price={price ?? ''}>
+  <ProductImage product={product} />
+  <div class="body">
+    <h3><a class="cover" href={href}>{product.title}</a></h3>
+    <div class="meta">
+      <Price price={product.priceInr} deal={product.dealPriceInr} sale={sale} />
+      <span class="badge">{product.links.map((l) => merchantName(l.merchant)).join(' · ')}</span>
+    </div>
+  </div>
+</article>

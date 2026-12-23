@@ -1,0 +1,17 @@
+---
+export const BANDS = [1000, 5000, 20000];
+interface Props { current: number | null }
+const { current } = Astro.props;
+const label = (n: number) => `Under ₹${n.toLocaleString('en-IN')}`;
+const href = (n: number | null) => {
+  const u = new URL(Astro.url);
+  if (n) u.searchParams.set('max', String(n));
+  else u.searchParams.delete('max');
+  u.searchParams.delete('s');
+  return `${u.pathname}${u.search}`;
+};
+---
+<nav class="chips" aria-label="Price">
+  <a class="chip" href={href(null)} aria-current={current ? undefined : 'page'}>Any price</a>
+  {BANDS.map((b) => <a class="chip" href={href(b)} aria-current={current === b ? 'page' : undefined}>{label(b)}</a>)}
+</nav>
