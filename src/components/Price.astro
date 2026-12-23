@@ -1,0 +1,9 @@
+---
+import { formatInr } from '../lib/format';
+interface Props { price: number | null; deal: number | null; sale: boolean }
+const { price, deal, sale } = Astro.props;
+const showDeal = sale && deal != null;
+---
+{showDeal ? (
+  <span class="deal"><strong>{formatInr(deal)}</strong>{price != null && price > deal && <s aria-label={`was ${formatInr(price)}`}>{formatInr(price)}</s>}</span>
+) : price != null ? <span>{formatInr(price)}</span> : null}

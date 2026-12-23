@@ -1,0 +1,4 @@
+---
+import { data } from '../lib/store';
+---
+{data.goatcounter && <script is:inline async data-goatcounter={`https://${data.goatcounter}.goatcounter.com/count`} src="https://gc.zgo.at/count.js"></script>}

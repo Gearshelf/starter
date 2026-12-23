@@ -1,0 +1,27 @@
+---
+import Store from '../../layouts/Store.astro';
+import CategoryChips from '../../components/CategoryChips.astro';
+import PriceBands from '../../components/PriceBands.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import Analytics from '../../components/Analytics.astro';
+import Filter from '../../components/Filter.astro';
+import { data } from '../../lib/store';
+import { path } from '../../lib/format';
+import type { Category } from '../../lib/store/types';
+
+export const getStaticPaths = () => data.categories.map((category) => ({ params: { slug: category.slug }, props: { category } }));
+const { category } = Astro.props as { category: Category };
+const products = data.products.filter((p) => p.categoryId === category.slug);
+---
+<Store title={category.name}>
+  <Analytics slot="head" />
+  <a class="back" href={path('/')}>← Back to store</a>
+  <section class="hero"><h1>{category.name}</h1></section>
+  <CategoryChips categories={data.categories} current={category.slug} />
+  <PriceBands current={null} />
+  <section class="section" data-results>
+    <h2 id="results-title">{products.length} products</h2>
+    <ProductGrid products={products} />
+    <Filter />
+  </section>
+</Store>

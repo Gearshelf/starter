@@ -1,0 +1,59 @@
+{
+  "name": "Byte Picks",
+  "tagline": "Gear I actually use, from my reels and videos.",
+  "accent": "#6d5dfc",
+  "instagram": "https://instagram.com/",
+  "youtube": "https://youtube.com/",
+  "saleMode": false,
+  "saleTitle": "",
+  "notice": "Demo store with placeholder products, made with Gearshelf Starter.",
+  "goatcounter": "",
+  "categories": [
+    {
+      "slug": "audio",
+      "name": "Audio"
+    },
+    {
+      "slug": "charging",
+      "name": "Charging"
+    },
+    {
+      "slug": "desk",
+      "name": "Desk setup"
+    },
+    {
+      "slug": "phone",
+      "name": "Phone gear"
+    },
+    {
+      "slug": "smart-home",
+      "name": "Smart home"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "reel-shooting-kit",
+      "name": "My reel shooting kit",
+      "kind": "kit",
+      "description": "All the gear from my \"How I shoot reels\" video.",
+      "video": "https://youtube.com/",
+      "products": [
+        "phone-gimbal",
+        "clip-mic",
+        "power-bank-20k"
+      ]
+    },
+    {
+      "slug": "my-desk-setup",
+      "name": "My desk setup",
+      "kind": "collection",
+      "description": "Everything on my desk right now.",
+      "products": [
+        "mech-keyboard",
+        "monitor-light",
+        "laptop-stand",
+        "gan-charger-65w"
+      ]
+    }
+  ]
+}

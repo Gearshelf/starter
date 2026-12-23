@@ -1,0 +1,12 @@
+---
+import type { Product } from '../lib/store/types';
+interface Props { product: Product; eager?: boolean }
+const { product, eager = false } = Astro.props;
+const src = `${Astro.locals.imageBase ?? '/img/'}${product.imageKey}`;
+const initials = product.title.split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+---
+<div class="thumb">
+  {product.imageKey
+    ? <img src={src} alt={product.title} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} width="800" height="600" />
+    : <div class="ph" role="img" aria-label={product.title}>{initials}</div>}
+</div>
